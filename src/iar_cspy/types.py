@@ -523,6 +523,8 @@ class LogSummary(_Result):
     mark: int
     categories: list[LogCategorySummary]
 
+
+@dataclass
 class CoverageLocation(_Result):
     """Where a coverage item is in the source. A function only has a start: its ``end_*`` are None."""
 
